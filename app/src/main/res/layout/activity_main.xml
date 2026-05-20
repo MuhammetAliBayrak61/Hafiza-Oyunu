@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- HOŞ GELDİNİZ -->
+        <TextView
+            android:id="@+id/hosgeldinTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hoş Geldiniz"
+            android:textSize="24sp"
+            android:textStyle="bold"
+
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="40dp"/>
+
+        <!-- İSİM -->
+        <EditText
+            android:id="@+id/isimText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="İsminizi giriniz"
+
+            app:layout_constraintTop_toBottomOf="@id/hosgeldinTv"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="24dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"/>
+
+        <!-- TEMA BAŞLIK -->
+        <TextView
+            android:id="@+id/temaBaslik"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tema Seç"
+            android:textStyle="bold"
+
+            app:layout_constraintTop_toBottomOf="@id/isimText"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp"/>
+
+        <!-- TEMA BUTONLARI -->
+        <LinearLayout
+            android:id="@+id/temaLayout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+
+            app:layout_constraintTop_toBottomOf="@id/temaBaslik"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Karma"
+                android:onClick="temaKart"/>
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sayı"
+                android:layout_marginStart="12dp"
+                android:onClick="temaSayi"/>
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hayvan"
+                android:layout_marginStart="12dp"
+                android:onClick="temaHayvan"/>
+        </LinearLayout>
+
+        <!-- KOLAY -->
+        <Button
+            android:id="@+id/btnKolay"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Kolay (4x4)"
+            android:onClick="kolay"
+
+            app:layout_constraintTop_toBottomOf="@id/temaLayout"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="32dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"/>
+
+        <!-- ORTA -->
+        <Button
+            android:id="@+id/btnOrta"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Orta (6x6)"
+            android:onClick="orta"
+
+            app:layout_constraintTop_toBottomOf="@id/btnKolay"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"/>
+
+        <!-- ZOR -->
+        <Button
+            android:id="@+id/btnZor"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Zor (8x8)"
+            android:onClick="zor"
+
+            app:layout_constraintTop_toBottomOf="@id/btnOrta"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="40dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>
